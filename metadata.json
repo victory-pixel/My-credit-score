@@ -1,0 +1,5 @@
+{
+  "name": "Mycreditscore",
+  "description": "Analyze mobile money statements to assess creditworthiness and financial behavior using AI.",
+  "requestFramePermissions": []
+}
